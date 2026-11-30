@@ -1,8 +1,8 @@
 {
   "enabled": true,
-  "version": "1.1.8",
-  "installer_url": "https://github.com/dhxiss/tradebot2-updates/releases/download/infolcs-v1.1.8/infoLCS_setup_1.1.8.exe",
-  "sha256": "51aebb37b014e23c7fdff7b2bca40d10057c5e53eb6b104c1d0377cbbd7da657",
-  "size_bytes": 61546299,
+  "version": "1.1.9",
+  "installer_url": "https://github.com/dhxiss/tradebot2-updates/releases/download/infolcs-v1.1.9/infoLCS_setup_1.1.9.exe",
+  "sha256": "71fdea594bf68113c3c452a8ee1183a6c27462344a704fda0964032e1155403e",
+  "size_bytes": 61547290,
   "message": ""
 }
