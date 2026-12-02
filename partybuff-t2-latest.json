@@ -1,8 +1,8 @@
 {
   "enabled": true,
-  "version": "3.0.6",
-  "installer_url": "https://github.com/dhxiss/tradebot2-updates/releases/download/partybuff-t2-v3.0.6/PartyBuff_T2_3.0.6_setup.exe.enc",
-  "sha256": "d1ad566a32a0e76ea016cba570d2356a95bd7a82ecf49e78466affba76874644",
-  "size_bytes": 52564073,
-  "message": "PC 시계가 맞지 않을 때 팀 연결이 끊기던 문제 수정"
+  "version": "3.0.9",
+  "installer_url": "https://github.com/dhxiss/tradebot2-updates/releases/download/partybuff-t2-v3.0.9/PartyBuff_T2_3.0.9_setup.exe.enc",
+  "sha256": "6cef41861007ee27b352e7b0dc3cbec0ab4a68459a41222a910c9c0f06d5ac01",
+  "size_bytes": 52571930,
+  "message": "인형 MP 기준 사용·주변 이용권 손님 자동 초대·파티 몰아서 주기 추가"
 }
