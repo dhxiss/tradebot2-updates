@@ -1,8 +1,8 @@
 {
   "enabled": true,
-  "version": "3.0.9",
-  "installer_url": "https://github.com/dhxiss/tradebot2-updates/releases/download/partybuff-t2-v3.0.9/PartyBuff_T2_3.0.9_setup.exe.enc",
-  "sha256": "6cef41861007ee27b352e7b0dc3cbec0ab4a68459a41222a910c9c0f06d5ac01",
-  "size_bytes": 52571930,
-  "message": "인형 MP 기준 사용·주변 이용권 손님 자동 초대·파티 몰아서 주기 추가"
+  "version": "3.0.10",
+  "installer_url": "https://github.com/dhxiss/tradebot2-updates/releases/download/partybuff-t2-v3.0.10/PartyBuff_T2_3.0.10_setup.exe.enc",
+  "sha256": "8cdf3cc13234a299eb396b597969b2d12c97cb327900e68a56fc5c972bcfcdb9",
+  "size_bytes": 52580771,
+  "message": "파티 몰아서 주기: 초대는 거래 즉시, 버프는 모아서 한꺼번에"
 }
