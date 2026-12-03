@@ -1,8 +1,8 @@
 {
   "enabled": true,
-  "version": "3.0.11",
-  "installer_url": "https://github.com/dhxiss/tradebot2-updates/releases/download/partybuff-t2-v3.0.11/PartyBuff_T2_3.0.11_setup.exe.enc",
-  "sha256": "41ccec0448f1551bd97ef722c55f7bfd05e49b39787d38afc3d3db3909687dfe",
-  "size_bytes": 52584431,
-  "message": "서버 통신 개선: 일감을 실시간으로 받고 데이터 사용량 감소"
+  "version": "3.0.12",
+  "installer_url": "https://github.com/dhxiss/tradebot2-updates/releases/download/partybuff-t2-v3.0.12/PartyBuff_T2_3.0.12_setup.exe.enc",
+  "sha256": "9402d6e6f59a242d1c233016272a1304f6a769d49ecdf5193b5e7ee3c1b21e0c",
+  "size_bytes": 52581725,
+  "message": "신서버 추가: 트리아, 켄트, 윈다우드"
 }
