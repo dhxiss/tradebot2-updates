@@ -1,8 +1,8 @@
 {
   "enabled": true,
-  "version": "1.4.97",
-  "installer_url": "https://github.com/dhxiss/tradebot2-updates/releases/download/v1.4.97/TradeBot2_T_1.4.97_setup.exe",
-  "sha256": "71354ac400b8be53ca70ccd1412e1796286494275fb16daf51b4ebfae487f8b0",
-  "size_bytes": 122929684,
-  "message": "텔레그램·디스코드 알림 탭 추가"
+  "version": "1.4.99",
+  "installer_url": "https://github.com/dhxiss/tradebot2-updates/releases/download/v1.4.99/TradeBot2_T_1.4.99_setup.exe",
+  "sha256": "c985e1e175335fb59a63fad8dc5be43d9335c86d3aaa11f8db16fde8bdb4b5d1",
+  "size_bytes": 122974929,
+  "message": "신서버 추가: 트리아, 켄트, 윈다우드 / 칼질교환이 꺼진 채 남던 문제 수정"
 }
