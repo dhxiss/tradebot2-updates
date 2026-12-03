@@ -1,8 +1,8 @@
 {
   "enabled": true,
-  "version": "3.0.10",
-  "installer_url": "https://github.com/dhxiss/tradebot2-updates/releases/download/partybuff-t2-v3.0.10/PartyBuff_T2_3.0.10_setup.exe.enc",
-  "sha256": "8cdf3cc13234a299eb396b597969b2d12c97cb327900e68a56fc5c972bcfcdb9",
-  "size_bytes": 52580771,
-  "message": "파티 몰아서 주기: 초대는 거래 즉시, 버프는 모아서 한꺼번에"
+  "version": "3.0.11",
+  "installer_url": "https://github.com/dhxiss/tradebot2-updates/releases/download/partybuff-t2-v3.0.11/PartyBuff_T2_3.0.11_setup.exe.enc",
+  "sha256": "41ccec0448f1551bd97ef722c55f7bfd05e49b39787d38afc3d3db3909687dfe",
+  "size_bytes": 52584431,
+  "message": "서버 통신 개선: 일감을 실시간으로 받고 데이터 사용량 감소"
 }
