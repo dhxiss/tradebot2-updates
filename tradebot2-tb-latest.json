@@ -1,8 +1,8 @@
 {
   "enabled": true,
-  "version": "1.4.99",
-  "installer_url": "https://github.com/dhxiss/tradebot2-updates/releases/download/v1.4.99/TradeBot2_T_1.4.99_setup.exe",
-  "sha256": "c985e1e175335fb59a63fad8dc5be43d9335c86d3aaa11f8db16fde8bdb4b5d1",
-  "size_bytes": 122974929,
-  "message": "신서버 추가: 트리아, 켄트, 윈다우드 / 칼질교환이 꺼진 채 남던 문제 수정"
+  "version": "1.4.100",
+  "installer_url": "https://github.com/dhxiss/tradebot2-updates/releases/download/v1.4.100/TradeBot2_T_1.4.100_setup.exe",
+  "sha256": "a365fc6c0e3aecfefdd1d90c01ca915cd77a39871e627dd8d21d6463fe2a9ef1",
+  "size_bytes": 122979027,
+  "message": "줄 수 있는 총 방수 1초 자동 갱신 / 1회 MP 소모량은 이 프로그램에만 적용"
 }
