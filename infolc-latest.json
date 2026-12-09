@@ -1,8 +1,8 @@
 {
   "enabled": true,
-  "version": "2.0.53",
-  "installer_url": "https://github.com/dhxiss/tradebot2-updates/releases/download/infolc-v2.0.53/infoLC_setup_2.0.53.exe",
-  "sha256": "eb6a9dfe877e996eef6762c7f5f1bf4818f32fa0fa77085a8fe12c5abcffb4e1",
-  "size_bytes": 61657537,
-  "message": "축복의 땅 봄·가을 좌표이동, 겨울이 가을로 가던 것 수정"
+  "version": "2.0.54",
+  "installer_url": "https://github.com/dhxiss/tradebot2-updates/releases/download/infolc-v2.0.54/infoLC_setup_2.0.54.exe",
+  "sha256": "a1a272167f0023929074098e85c71f8c8c956314ecbd3ea7218a8386d8be776b",
+  "size_bytes": 61659218,
+  "message": "몹몰이 돈 더미 칸에서 60초씩 멈추던 것 수정"
 }
