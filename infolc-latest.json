@@ -1,8 +1,8 @@
 {
   "enabled": true,
-  "version": "2.0.50",
-  "installer_url": "https://github.com/dhxiss/tradebot2-updates/releases/download/infolc-v2.0.50/infoLC_setup_2.0.50.exe",
-  "sha256": "ed1fe5f77a8fb6a332286d15f046e861975f85677ec4a1b05650602ad7a642ca",
-  "size_bytes": 61657224,
-  "message": "게임 26.12.08 패치 대응"
+  "version": "2.0.51",
+  "installer_url": "https://github.com/dhxiss/tradebot2-updates/releases/download/infolc-v2.0.51/infoLC_setup_2.0.51.exe",
+  "sha256": "9cbc27d7bd2808e81ba32551985c6d5c8bddefb74296e42d9eea6754ce9da615",
+  "size_bytes": 61660270,
+  "message": "게임 26.12.08 패치 뒤 HUD 그림 갱신(사냥 감시 속도·힐·PvP 토글)"
 }
