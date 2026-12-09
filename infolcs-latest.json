@@ -1,8 +1,8 @@
 {
   "enabled": true,
-  "version": "1.1.30",
-  "installer_url": "https://github.com/dhxiss/tradebot2-updates/releases/download/infolcs-v1.1.30/infoLCS_setup_1.1.30.exe",
-  "sha256": "a53bbffb1d97ff22f07cfe31deeda9660c5facf951959c6ed50bf9437583e60a",
-  "size_bytes": 61592563,
-  "message": "게임 26.12.08 패치 뒤 F2 탭·F칸 빈 칸 그림 갱신(F2 버프·귀환 주문서·화살·F12·축순 빈 칸)"
+  "version": "1.1.31",
+  "installer_url": "https://github.com/dhxiss/tradebot2-updates/releases/download/infolcs-v1.1.31/infoLCS_setup_1.1.31.exe",
+  "sha256": "89dbcf7b4e3ed28216c10e9181fddbd1c9fd92e171860e612eda790c12e42dd5",
+  "size_bytes": 61583076,
+  "message": "마법사가 자기 칸 힐 뒤 파티 힐을 멈추던 문제 수정"
 }
