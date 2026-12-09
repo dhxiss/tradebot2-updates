@@ -1,8 +1,9 @@
 {
   "enabled": true,
-  "version": "3.0.12",
-  "installer_url": "https://github.com/dhxiss/tradebot2-updates/releases/download/partybuff-t2-v3.0.12/PartyBuff_T2_3.0.12_setup.exe.enc",
-  "sha256": "9402d6e6f59a242d1c233016272a1304f6a769d49ecdf5193b5e7ee3c1b21e0c",
-  "size_bytes": 52581725,
-  "message": "신서버 추가: 트리아, 켄트, 윈다우드"
+  "version": "3.0.14",
+  "installer_url": "https://github.com/dhxiss/tradebot2-updates/releases/download/partybuff-t2-v3.0.14/PartyBuff_T2_3.0.14_setup.exe.enc",
+  "sha256": "d1e82506faed59bc3128a98198b4b1f7b37849c04fb6e0544d8ce53e0d658931",
+  "size_bytes": 52587818,
+  "message": "이용권 검색·일권 수기 등록·거래중/초대중 안내 멘트·헤이스트 담당 봇 자신도 시전",
+  "force": true
 }
