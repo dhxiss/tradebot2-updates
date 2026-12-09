@@ -1,9 +1,8 @@
 {
   "enabled": true,
-  "version": "3.0.14",
-  "installer_url": "https://github.com/dhxiss/tradebot2-updates/releases/download/partybuff-t2-v3.0.14/PartyBuff_T2_3.0.14_setup.exe.enc",
-  "sha256": "d1e82506faed59bc3128a98198b4b1f7b37849c04fb6e0544d8ce53e0d658931",
-  "size_bytes": 52587818,
-  "message": "이용권 검색·일권 수기 등록·거래중/초대중 안내 멘트·헤이스트 담당 봇 자신도 시전",
-  "force": true
+  "version": "3.0.15",
+  "installer_url": "https://github.com/dhxiss/tradebot2-updates/releases/download/partybuff-t2-v3.0.15/PartyBuff_T2_3.0.15_setup.exe.enc",
+  "sha256": "d46e4bd5bc36f8a092a7d89b2d24af4cfbe9d2efcd3267c739228f26ca19d9e5",
+  "size_bytes": 52591751,
+  "message": "게임 26.12.08 패치 대응: 사망 후 자동 복귀"
 }
