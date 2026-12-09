@@ -1,8 +1,8 @@
 {
   "enabled": true,
-  "version": "2.0.51",
-  "installer_url": "https://github.com/dhxiss/tradebot2-updates/releases/download/infolc-v2.0.51/infoLC_setup_2.0.51.exe",
-  "sha256": "9cbc27d7bd2808e81ba32551985c6d5c8bddefb74296e42d9eea6754ce9da615",
-  "size_bytes": 61660270,
-  "message": "게임 26.12.08 패치 뒤 HUD 그림 갱신(사냥 감시 속도·힐·PvP 토글)"
+  "version": "2.0.52",
+  "installer_url": "https://github.com/dhxiss/tradebot2-updates/releases/download/infolc-v2.0.52/infoLC_setup_2.0.52.exe",
+  "sha256": "cbdc5b51de45b68864c767103d175c7ed71c834c1acc1a6f042ac8fbc2c51280",
+  "size_bytes": 61661777,
+  "message": "게임 26.12.08 패치 뒤 F2 탭·F칸 빈 칸 그림 갱신(F2 버프·귀환 주문서·화살·F12·축순 빈 칸)"
 }
