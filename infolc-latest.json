@@ -1,8 +1,8 @@
 {
   "enabled": true,
-  "version": "2.0.52",
-  "installer_url": "https://github.com/dhxiss/tradebot2-updates/releases/download/infolc-v2.0.52/infoLC_setup_2.0.52.exe",
-  "sha256": "cbdc5b51de45b68864c767103d175c7ed71c834c1acc1a6f042ac8fbc2c51280",
-  "size_bytes": 61661777,
-  "message": "게임 26.12.08 패치 뒤 F2 탭·F칸 빈 칸 그림 갱신(F2 버프·귀환 주문서·화살·F12·축순 빈 칸)"
+  "version": "2.0.53",
+  "installer_url": "https://github.com/dhxiss/tradebot2-updates/releases/download/infolc-v2.0.53/infoLC_setup_2.0.53.exe",
+  "sha256": "eb6a9dfe877e996eef6762c7f5f1bf4818f32fa0fa77085a8fe12c5abcffb4e1",
+  "size_bytes": 61657537,
+  "message": "축복의 땅 봄·가을 좌표이동, 겨울이 가을로 가던 것 수정"
 }
