@@ -1,8 +1,8 @@
 {
   "enabled": true,
-  "version": "1.1.28",
-  "installer_url": "https://github.com/dhxiss/tradebot2-updates/releases/download/infolcs-v1.1.28/infoLCS_setup_1.1.28.exe",
-  "sha256": "6cb3e48ef6669e9e6c0d4b960456e20c59412baea5d9266da4c504faeec42c7f",
-  "size_bytes": 61585662,
-  "message": "게임 26.12.08 패치 대응"
+  "version": "1.1.29",
+  "installer_url": "https://github.com/dhxiss/tradebot2-updates/releases/download/infolcs-v1.1.29/infoLCS_setup_1.1.29.exe",
+  "sha256": "8b2b35e6ce27033f0ada61a03d1016e41a122479ae932f12d60a50885d1dcf40",
+  "size_bytes": 61584003,
+  "message": "게임 26.12.08 패치 뒤 HUD 그림 갱신(사냥 감시 속도·힐·PvP 토글)"
 }
