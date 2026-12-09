@@ -1,8 +1,8 @@
 {
   "enabled": true,
-  "version": "2.0.49",
-  "installer_url": "https://github.com/dhxiss/tradebot2-updates/releases/download/infolc-v2.0.49/infoLC_setup_2.0.49.exe",
-  "sha256": "cb4c7866025349c67f30d8b3387a3a282355b03463b0df532da75360ec0c08e5",
-  "size_bytes": 61655590,
-  "message": ""
+  "version": "2.0.50",
+  "installer_url": "https://github.com/dhxiss/tradebot2-updates/releases/download/infolc-v2.0.50/infoLC_setup_2.0.50.exe",
+  "sha256": "ed1fe5f77a8fb6a332286d15f046e861975f85677ec4a1b05650602ad7a642ca",
+  "size_bytes": 61657224,
+  "message": "게임 26.12.08 패치 대응"
 }
