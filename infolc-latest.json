@@ -1,8 +1,8 @@
 {
   "enabled": true,
-  "version": "2.0.55",
-  "installer_url": "https://github.com/dhxiss/tradebot2-updates/releases/download/infolc-v2.0.55/infoLC_setup_2.0.55.exe",
-  "sha256": "b188389c3ae9a92a58efd64b4d4fb72af8d6f05050c6ce2e2509aa953ee0d9ff",
-  "size_bytes": 61657705,
-  "message": "마법사가 자기 칸 힐 뒤 파티 힐을 멈추던 문제 수정"
+  "version": "2.0.61",
+  "installer_url": "https://github.com/dhxiss/tradebot2-updates/releases/download/infolc-v2.0.61/infoLC_setup_2.0.61.exe",
+  "sha256": "2f62ff1636e206ee8b6d1f20581b4ccdff585f2a5525b48e5baa0037ac9c4e58",
+  "size_bytes": 61669292,
+  "message": ""
 }
