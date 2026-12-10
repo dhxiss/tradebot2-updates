@@ -1,8 +1,8 @@
 {
   "enabled": true,
-  "version": "3.0.15",
-  "installer_url": "https://github.com/dhxiss/tradebot2-updates/releases/download/partybuff-t2-v3.0.15/PartyBuff_T2_3.0.15_setup.exe.enc",
-  "sha256": "d46e4bd5bc36f8a092a7d89b2d24af4cfbe9d2efcd3267c739228f26ca19d9e5",
-  "size_bytes": 52591751,
-  "message": "게임 26.12.08 패치 대응: 사망 후 자동 복귀"
+  "version": "3.0.16",
+  "installer_url": "https://github.com/dhxiss/tradebot2-updates/releases/download/partybuff-t2-v3.0.16/PartyBuff_T2_3.0.16_setup.exe.enc",
+  "sha256": "8b446d9f5acafcc788dfabaf8d100399b5535240e1b2c234ed07f76f4522a7b6",
+  "size_bytes": 52584815,
+  "message": "판매 헤이스트: 헤이스트 캐릭 중 MP 제일 많은 한 명만 시전"
 }
