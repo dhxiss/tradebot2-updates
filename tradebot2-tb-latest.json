@@ -1,8 +1,8 @@
 {
   "enabled": true,
-  "version": "1.4.100",
-  "installer_url": "https://github.com/dhxiss/tradebot2-updates/releases/download/v1.4.100/TradeBot2_T_1.4.100_setup.exe",
-  "sha256": "a365fc6c0e3aecfefdd1d90c01ca915cd77a39871e627dd8d21d6463fe2a9ef1",
-  "size_bytes": 122979027,
-  "message": "줄 수 있는 총 방수 1초 자동 갱신 / 1회 MP 소모량은 이 프로그램에만 적용"
+  "version": "1.4.103",
+  "installer_url": "https://github.com/dhxiss/tradebot2-updates/releases/download/v1.4.103/TradeBot2_T_1.4.103_setup.exe",
+  "sha256": "da5047cd9ab3b25267860f96ecc0c0393b84a0d599c210399c2bf916a4c838c3",
+  "size_bytes": 122984659,
+  "message": "게임접속 버튼 추가(퍼플 게임 실행부터 캐릭터 접속까지 자동) / 게임 계정을 적으면 창 자동 선택 / 프로필 2개(hey1·hey2)"
 }
