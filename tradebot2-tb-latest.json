@@ -1,8 +1,8 @@
 {
   "enabled": true,
-  "version": "1.4.103",
-  "installer_url": "https://github.com/dhxiss/tradebot2-updates/releases/download/v1.4.103/TradeBot2_T_1.4.103_setup.exe",
-  "sha256": "da5047cd9ab3b25267860f96ecc0c0393b84a0d599c210399c2bf916a4c838c3",
-  "size_bytes": 122984659,
-  "message": "게임접속 버튼 추가(퍼플 게임 실행부터 캐릭터 접속까지 자동) / 게임 계정을 적으면 창 자동 선택 / 프로필 2개(hey1·hey2)"
+  "version": "1.4.104",
+  "installer_url": "https://github.com/dhxiss/tradebot2-updates/releases/download/v1.4.104/TradeBot2_T_1.4.104_setup.exe",
+  "sha256": "dfbf5c88e720aef55a1f1e77812f5fa45433236584b74923cbc72f8944394b13",
+  "size_bytes": 123062483,
+  "message": "사망 후 저장 위치로 자동 복귀 / 게임접속 후 저장 위치로 이동해 거래 시작 / 게임접속 버튼(퍼플 자동 접속)"
 }
