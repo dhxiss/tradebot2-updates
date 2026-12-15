@@ -1,8 +1,8 @@
 {
   "enabled": true,
-  "version": "1.4.104",
-  "installer_url": "https://github.com/dhxiss/tradebot2-updates/releases/download/v1.4.104/TradeBot2_T_1.4.104_setup.exe",
-  "sha256": "dfbf5c88e720aef55a1f1e77812f5fa45433236584b74923cbc72f8944394b13",
-  "size_bytes": 123062483,
-  "message": "사망 후 저장 위치로 자동 복귀 / 게임접속 후 저장 위치로 이동해 거래 시작 / 게임접속 버튼(퍼플 자동 접속)"
+  "version": "1.4.105",
+  "installer_url": "https://github.com/dhxiss/tradebot2-updates/releases/download/v1.4.105/TradeBot2_T_1.4.105_setup.exe",
+  "sha256": "5d5126453b39ca58361a8c37fba13616fc82d46952095a1742004f813ae32274",
+  "size_bytes": 123065555,
+  "message": "가격표에 없는 금액이 올라오면 게임이 튕기던 문제 수정 / 사망 후 저장 위치로 자동 복귀 / 게임접속 후 저장 위치로 이동해 거래 시작"
 }
