@@ -1,8 +1,8 @@
 {
   "enabled": true,
-  "version": "3.0.17",
-  "installer_url": "https://github.com/dhxiss/tradebot2-updates/releases/download/partybuff-t2-v3.0.17/PartyBuff_T2_3.0.17_setup.exe.enc",
-  "sha256": "520c452e43214dc493d373feeb07789685dcdbc6a4cc806d4db4a5488973f557",
-  "size_bytes": 52596789,
-  "message": "문제 확인용 로그 전송 개선"
+  "version": "3.0.18",
+  "installer_url": "https://github.com/dhxiss/tradebot2-updates/releases/download/partybuff-t2-v3.0.18/PartyBuff_T2_3.0.18_setup.exe.enc",
+  "sha256": "2188dc640e6d89475c5317a0ad2122092b3ec4fb0926ef861da949ee49f70f2f",
+  "size_bytes": 52593308,
+  "message": "게임 업데이트(12월 16일) 대응: 이동·부활"
 }
