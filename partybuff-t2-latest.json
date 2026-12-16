@@ -1,8 +1,8 @@
 {
   "enabled": true,
-  "version": "3.0.16",
-  "installer_url": "https://github.com/dhxiss/tradebot2-updates/releases/download/partybuff-t2-v3.0.16/PartyBuff_T2_3.0.16_setup.exe.enc",
-  "sha256": "8b446d9f5acafcc788dfabaf8d100399b5535240e1b2c234ed07f76f4522a7b6",
-  "size_bytes": 52584815,
-  "message": "íŒë§¤ í—¤ì´ìŠ¤íŠ¸: í—¤ì´ìŠ¤íŠ¸ ìºë¦­ ì¤‘ MP ì œì¼ ë§ì€ í•œ ëª…ë§Œ ì‹œì „"
+  "version": "3.0.17",
+  "installer_url": "https://github.com/dhxiss/tradebot2-updates/releases/download/partybuff-t2-v3.0.17/PartyBuff_T2_3.0.17_setup.exe.enc",
+  "sha256": "520c452e43214dc493d373feeb07789685dcdbc6a4cc806d4db4a5488973f557",
+  "size_bytes": 52596789,
+  "message": "¹®Á¦ È®ÀÎ¿ë ·Î±× Àü¼Û °³¼±"
 }
