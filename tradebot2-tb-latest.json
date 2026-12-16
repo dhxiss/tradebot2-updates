@@ -1,8 +1,8 @@
 {
   "enabled": true,
-  "version": "1.4.108",
-  "installer_url": "https://github.com/dhxiss/tradebot2-updates/releases/download/v1.4.108/TradeBot2_T_1.4.108_setup.exe",
-  "sha256": "c9b5f7419d979059e7d97596f274f6c5275caaece52782ecdc3de0109d74c617",
-  "size_bytes": 123071699,
-  "message": "문제 확인용 로그 전송 개선"
+  "version": "1.4.109",
+  "installer_url": "https://github.com/dhxiss/tradebot2-updates/releases/download/v1.4.109/TradeBot2_T_1.4.109_setup.exe",
+  "sha256": "d193998016b9b60bc0dff65c8764cd042fe25bb2a5faa73dc27913630effd509",
+  "size_bytes": 123077331,
+  "message": "게임 업데이트(12월 16일) 대응: 저장 위치 이동·사망 후 복귀"
 }
