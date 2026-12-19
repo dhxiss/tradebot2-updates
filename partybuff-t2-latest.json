@@ -1,8 +1,8 @@
 {
   "enabled": true,
-  "version": "3.0.20",
-  "installer_url": "https://github.com/dhxiss/tradebot2-updates/releases/download/partybuff-t2-v3.0.20/PartyBuff_T2_3.0.20_setup.exe.enc",
-  "sha256": "41d9967b065452311e5f00a7219cd9e17603b2a3b0349dbcc6d9093189300871",
-  "size_bytes": 52589880,
-  "message": "파티 몰아서 주기: 파티 인원을 실제 파티에 들어와 있는 캐릭터만 세도록 변경"
+  "version": "3.0.21",
+  "installer_url": "https://github.com/dhxiss/tradebot2-updates/releases/download/partybuff-t2-v3.0.21/PartyBuff_T2_3.0.21_setup.exe.enc",
+  "sha256": "bd6f9bc01c04f39f4d6e573f63afc3b3a4ba952777c8d0de8143bf6b6321c4db",
+  "size_bytes": 52593194,
+  "message": "로그 전송 간격 조정(안정화)"
 }
