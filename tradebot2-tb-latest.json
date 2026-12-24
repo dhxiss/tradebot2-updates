@@ -1,8 +1,8 @@
 {
   "enabled": true,
-  "version": "1.4.110",
-  "installer_url": "https://github.com/dhxiss/tradebot2-updates/releases/download/v1.4.110/TradeBot2_T_1.4.110_setup.exe",
-  "sha256": "4dff09c25aa8365338dc4550250c37acabd285a115f0fc505806d491fee6c0c2",
-  "size_bytes": 123075283,
-  "message": "로그 전송 간격 조정(안정화)"
+  "version": "1.4.111",
+  "installer_url": "https://github.com/dhxiss/tradebot2-updates/releases/download/v1.4.111/TradeBot2_T_1.4.111_setup.exe",
+  "sha256": "dfe447d5a8a35623ff7a05bacecd4b6c6432259be2567118ea79d4136f7850aa",
+  "size_bytes": 123078867,
+  "message": "게임 업데이트 뒤 켜 둔 게임 창과 새로 켠 게임 창이 모두 작동하도록 개선"
 }
