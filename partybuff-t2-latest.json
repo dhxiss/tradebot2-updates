@@ -1,8 +1,8 @@
 {
   "enabled": true,
-  "version": "3.0.23",
-  "installer_url": "https://github.com/dhxiss/tradebot2-updates/releases/download/partybuff-t2-v3.0.23/PartyBuff_T2_3.0.23_setup.exe.enc",
-  "sha256": "db84ec37ca87eda7a3284d551a58403ba802d2272e8b7a1abdacdce6c7901e64",
-  "size_bytes": 52588089,
-  "message": "게임 업데이트 뒤 켜 둔 창과 새로 켠 창 모두 작동, 헤이스트는 MP % 높은 순, 자동 초대 실패 뒤 칼질 바로 접수"
+  "version": "3.0.25",
+  "installer_url": "https://github.com/dhxiss/tradebot2-updates/releases/download/partybuff-t2-v3.0.25/PartyBuff_T2_3.0.25_setup.exe.enc",
+  "sha256": "d979c9317e6f7b46b4dbe2d32a411b7e6652a823cb03c031579519c9c65d1eb7",
+  "size_bytes": 52596348,
+  "message": "주변 자동 초대 손님에게도 파티 탈퇴 안내, 고객 이용권 목록에 번호와 총 고객 수 표시"
 }
