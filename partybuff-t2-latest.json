@@ -1,8 +1,8 @@
 {
   "enabled": true,
-  "version": "3.0.27",
-  "installer_url": "https://github.com/dhxiss/tradebot2-updates/releases/download/partybuff-t2-v3.0.27/PartyBuff_T2_3.0.27_setup.exe.enc",
-  "sha256": "eda2a501bf81e441ea5924d8ed669d4b32e8191e66c23031d8890633e37bb7b7",
-  "size_bytes": 52606599,
-  "message": "블레스웨폰도 MP %가 높은 캐릭터가 한 번만 시전, 텔레그램 알림 탭 추가"
+  "version": "3.0.28",
+  "installer_url": "https://github.com/dhxiss/tradebot2-updates/releases/download/partybuff-t2-v3.0.28/PartyBuff_T2_3.0.28_setup.exe.enc",
+  "sha256": "cad9e9c2e1f043e4f2259e8c062f767aaecc0ee463765673274a1df65d49f59f",
+  "size_bytes": 52605867,
+  "message": "팀 캐릭터가 거래 신청만 하고 있을 때도 이용권 손님을 바로 접수"
 }
