@@ -1,8 +1,8 @@
 {
   "enabled": true,
-  "version": "3.0.28",
-  "installer_url": "https://github.com/dhxiss/tradebot2-updates/releases/download/partybuff-t2-v3.0.28/PartyBuff_T2_3.0.28_setup.exe.enc",
-  "sha256": "cad9e9c2e1f043e4f2259e8c062f767aaecc0ee463765673274a1df65d49f59f",
-  "size_bytes": 52605867,
-  "message": "팀 캐릭터가 거래 신청만 하고 있을 때도 이용권 손님을 바로 접수"
+  "version": "3.0.29",
+  "installer_url": "https://github.com/dhxiss/tradebot2-updates/releases/download/partybuff-t2-v3.0.29/PartyBuff_T2_3.0.29_setup.exe.enc",
+  "sha256": "5255bdee3abc72079f25d0c59656ea353333560872a05950c2747a4399e6ca53",
+  "size_bytes": 52599908,
+  "message": "이용권 목록을 최근 등록일순으로 표시"
 }
